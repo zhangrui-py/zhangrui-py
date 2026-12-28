@@ -10,6 +10,7 @@ const portfolio = {
   email: "3599215279@qq.com",
   github: "https://zhangrui-py.github.io/zhangrui-py/",
   csdn: "https://www.csdn.net/",
+  gitee: "https://gitee.com/",
   skillCount: "06",
   about: "我正在系统学习 Python 数据采集与自动化。每个项目都从一个具体问题出发，完成从抓取、清洗到可视化展示的完整流程。",
   skills: ["Python", "Requests", "Beautiful Soup", "Selenium", "Pandas", "SQL"],
